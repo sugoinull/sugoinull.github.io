@@ -2,27 +2,27 @@
   {
     "name": "Aniyomi: Anime Fire - SugoiNull",
     "pkg": "eu.kanade.tachiyomi.animeextension.pt.animefire",
-    "apk": "aniyomi-pt.animefire-v14.7.apk",
+    "apk": "aniyomi-pt.animefire-v14.10.apk",
     "lang": "pt",
-    "code": 7,
-    "version": "14.7",
+    "code": 10,
+    "version": "14.10",
     "nsfw": 0,
     "sources": [
       {
         "name": "Anime Fire - SugoiNull",
         "lang": "pt-BR",
         "id": "6314087804593276797",
-        "baseUrl": "https://animefire.io"
+        "baseUrl": "https://animefire.one"
       }
     ]
   },
   {
     "name": "Aniyomi: Aniture PT - SugoiNull",
     "pkg": "eu.kanade.tachiyomi.animeextension.pt.aniturept",
-    "apk": "aniyomi-pt.aniturept-v14.4.apk",
+    "apk": "aniyomi-pt.aniturept-v14.6.apk",
     "lang": "pt",
-    "code": 4,
-    "version": "14.4",
+    "code": 6,
+    "version": "14.6",
     "nsfw": 0,
     "sources": [
       {
@@ -427,6 +427,126 @@
         "lang": "en",
         "id": "3449364639921099305",
         "baseUrl": "https://nhentai.net"
+      }
+    ]
+  },
+  {
+    "name": "Aniyomi: HStream - SugoiNull",
+    "pkg": "eu.kanade.tachiyomi.animeextension.all.hstream",
+    "apk": "aniyomi-all.hstream-v14.3.apk",
+    "lang": "all",
+    "code": 3,
+    "version": "14.3",
+    "nsfw": 1,
+    "hasReadme": 0,
+    "hasChangelog": 0,
+    "sources": [
+      {
+        "name": "HStream - SugoiNull",
+        "lang": "all",
+        "id": "8910482019482019482",
+        "baseUrl": "https://hstream.moe",
+        "versionId": 1
+      }
+    ]
+  },
+  {
+    "name": "Aniyomi: AnimesDrive - SugoiNull",
+    "pkg": "eu.kanade.tachiyomi.animeextension.pt.animesdrive",
+    "apk": "aniyomi-pt.animesdrive-v14.5.apk",
+    "lang": "pt",
+    "code": 5,
+    "version": "14.5",
+    "nsfw": 0,
+    "hasReadme": 0,
+    "hasChangelog": 0,
+    "sources": [
+      {
+        "name": "AnimesDrive - SugoiNull",
+        "lang": "pt-BR",
+        "id": "6980185956448669439",
+        "baseUrl": "https://animesdrive.cloud",
+        "versionId": 1
+      }
+    ]
+  },
+  {
+    "name": "Aniyomi: Otakulogia - SugoiNull",
+    "pkg": "eu.kanade.tachiyomi.animeextension.pt.otakulogia",
+    "apk": "aniyomi-pt.otakulogia-v14.3.apk",
+    "lang": "pt",
+    "code": 3,
+    "version": "14.3",
+    "nsfw": 0,
+    "hasReadme": 0,
+    "hasChangelog": 0,
+    "sources": [
+      {
+        "name": "Otakulogia - SugoiNull",
+        "lang": "pt-BR",
+        "id": "7849204857201948572",
+        "baseUrl": "https://otakulogia.com",
+        "versionId": 1
+      }
+    ]
+  },
+  {
+    "name": "Tachiyomi: FanFox - SugoiNull",
+    "pkg": "eu.kanade.tachiyomi.extension.en.fanfox",
+    "apk": "tachiyomi-en.fanfox-v1.4.1.apk",
+    "lang": "en",
+    "code": 1,
+    "version": "1.4.1",
+    "nsfw": 0,
+    "hasReadme": 0,
+    "hasChangelog": 0,
+    "sources": [
+      {
+        "name": "FanFox - SugoiNull",
+        "lang": "en",
+        "id": "3928645328812950179",
+        "baseUrl": "https://fanfox.net",
+        "versionId": 1
+      }
+    ]
+  },
+  {
+    "name": "Tachiyomi: MangaNato - SugoiNull",
+    "pkg": "eu.kanade.tachiyomi.extension.en.manganato",
+    "apk": "tachiyomi-en.manganato-v1.4.1.apk",
+    "lang": "en",
+    "code": 1,
+    "version": "1.4.1",
+    "nsfw": 0,
+    "hasReadme": 0,
+    "hasChangelog": 0,
+    "sources": [
+      {
+        "name": "MangaNato - SugoiNull",
+        "lang": "en",
+        "id": "2860658578458361097",
+        "baseUrl": "https://www.manganato.gg",
+        "versionId": 1
+      }
+    ]
+  },
+  {
+    "name": "Tachiyomi: MangaTown - SugoiNull",
+    "pkg": "eu.kanade.tachiyomi.extension.en.mangatown",
+    "apk": "tachiyomi-en.mangatown-v1.4.1.apk",
+    "lang": "en",
+    "code": 1,
+    "version": "1.4.1",
+    "nsfw": 0,
+    "hasReadme": 0,
+    "hasChangelog": 0,
+    "sources": [
+      {
+        "name": "MangaTown - SugoiNull",
+        "lang": "en",
+        "id": "3004257320000505753",
+        "baseUrl": "https://www.mangatown.com",
+        "versionId": 1
       }
     ]
   }
